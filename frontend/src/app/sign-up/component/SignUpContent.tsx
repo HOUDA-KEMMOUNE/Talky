@@ -4,7 +4,9 @@ function    Header()
 {
     return (
         <header>
-            <h1>
+            <h1
+                className="text-[1.8rem] font-bold"
+            >
                 Create Account 
             </h1>
             <p>
