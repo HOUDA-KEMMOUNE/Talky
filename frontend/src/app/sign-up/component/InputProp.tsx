@@ -5,11 +5,12 @@ type    inputPropType = {
     placeholder: string,
     Icon: LucideIcon,
     label: string,
-    color?: string
+    color?: string,
+    width: string
 
 }
 
-export default function    InputProp({type, placeholder, Icon, label, color}: inputPropType)
+export default function    InputProp({type, placeholder, Icon, label, color, width}: inputPropType)
 {
     return (
         <div
@@ -21,9 +22,9 @@ export default function    InputProp({type, placeholder, Icon, label, color}: in
             </label>
 
             <div
-                className="flex gap-3 border w-[34%] 
+                className={`flex gap-3 border ${width} 
                 bg-background-border border-text-border
-                h-10 pl-2 rounded-lg mt-2"
+                h-10 pl-2 rounded-lg mt-2`}
             >
                 <div
                     className="flex justify-center items-center"

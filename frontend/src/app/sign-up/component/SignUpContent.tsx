@@ -1,5 +1,7 @@
 import { Heart, User } from "lucide-react"
 import  InputProp from "./InputProp"
+import  SignUpForm from "./SignUpForm"
+
 
 function    Header()
 {
@@ -36,13 +38,7 @@ export default function SignUpContent()
     return (
         <div>
             <Header />
-            <InputProp
-                type="text"
-                placeholder="Your name"
-                Icon={User}
-                label="Display Name"
-                color="text-softer"
-            />
+            <SignUpForm />
         </div>
     )
 } 
