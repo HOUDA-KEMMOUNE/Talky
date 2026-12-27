@@ -3,13 +3,23 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --secondary: #10b981;
+  --soft: #383737a8;
+  --softer: #999e9ed6;
+  --input-text: #414a4ad6;
+  --secondary: #099365;
+  --background-border: #f1f5f9df;
+  --text-border: #c8ced442;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-secondary: var(--secondary);
+  --color-background-border: var(--background-border);
+  --color-text-border: var(--text-border);
+  --color-input-text: var(--input-text);
+  --color-soft: var(--soft);
+  --color-softer: var(--softer);
   --font-sans: var(--font-plus-jakarta-sans);
   --font-mono: var(--font-geist-mono);
 }
