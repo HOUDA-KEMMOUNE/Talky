@@ -1,8 +1,9 @@
 import express from "express";
+import cors from "cors";
 
 const   app = express();
 
-app.use(core({
+app.use(cors({
     origin: "http://localhost:3000"
 }))
 
@@ -13,3 +14,5 @@ app.get("/api/health", (req, res) => {
         message: "Talky walky ;D"
     })
 })
+
+export default app;
