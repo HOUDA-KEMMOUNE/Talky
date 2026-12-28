@@ -36,7 +36,9 @@ function    Header()
 export default function SignUpContent()
 {
     return (
-        <div>
+        <div
+            className="max-w-100 mx-auto"
+        >
             <Header />
             <SignUpForm />
         </div>
