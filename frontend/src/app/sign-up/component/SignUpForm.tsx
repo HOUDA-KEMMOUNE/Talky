@@ -1,5 +1,6 @@
 import  InputProp from "./InputProp"
 import  PasswordInput from "./PasswordInput"
+import  CheckBoxComp from "./CheckBoxComp"
 import { User, AtSign, Mail } from "lucide-react"
 
 // <AtSign /> <Mail />
@@ -49,6 +50,8 @@ export default function SignUpForm()
                 width="sm:w-[28rem] max-[638px]:w-full"
                 showStrength={false}
             />
+
+            <CheckBoxComp />
         </form>
     )
 }
